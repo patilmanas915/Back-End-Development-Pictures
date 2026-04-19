@@ -16,6 +16,52 @@ It provides REST APIs to **create, retrieve, update, and delete pictures**, alon
 
 ---
 
+## ⚙️ Environment Setup
+
+This project was initialized using the provided course template and configured successfully.
+
+### 🧰 Setup Steps
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/patilmanas915/Back-End-Development-Pictures.git
+cd Back-End-Development-Pictures
+```
+
+2. Run the setup script:
+
+```bash
+bin/setup.sh
+```
+
+3. Activate the virtual environment:
+
+```bash
+source backend-pics-venv/bin/activate
+```
+
+---
+
+### 🐍 Python Version
+
+```text
+Python 3.9.x
+```
+
+---
+
+### 📦 Virtual Environment
+
+```text
+backend-pics-venv
+```
+
+✔ The setup script installs dependencies and prepares the development environment.
+✔ The application runs successfully after setup.
+
+---
+
 ## 📂 Features
 
 * ✅ Health check endpoint (`/health`)
@@ -55,6 +101,8 @@ pytest
 
 ## 📡 API Example
 
+### Health Check
+
 ```bash
 curl http://localhost:5000/health
 ```
@@ -75,4 +123,4 @@ Response:
 
 ## 👨‍💻 Author
 
-Manas Patil
+**Manas Patil**
